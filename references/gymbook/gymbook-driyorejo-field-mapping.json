@@ -1,0 +1,23 @@
+{
+  "source": "Gymbook Excel export",
+  "branch_inference": {
+    "source": "filename",
+    "match": "DRIYOREJO",
+    "branch_id": "driyorejo"
+  },
+  "fields": {
+    "Member Id": "externalId",
+    "Name": "name",
+    "Mobile": "phone",
+    "Email": "email",
+    "Member Added": "joinedAt",
+    "Plan Name": "memberships[0].plan",
+    "Plan Amount": "transactions[0].amount",
+    "Paid": "transactions[0].status",
+    "Pending Amount": "transactions[0].status",
+    "Purchase Date": "memberships[0].start",
+    "Expiry Date": "memberships[0].expiry",
+    "Gender": "tags[]",
+    "Age": "not imported (PII minimization)"
+  }
+}

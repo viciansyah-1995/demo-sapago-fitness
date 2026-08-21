@@ -29,5 +29,5 @@ export type Member = {
 };
 
 export type Activity = { id: string; memberId: string; at: string; title: string; detail?: string };
+export type MemberNote = { id: string; memberId: string; author: string; at: string; content: string };
 export type SegmentPreset = 'all' | 'active' | 'expiring7' | 'expired' | 'inactive30' | 'highValue' | 'followup';
-

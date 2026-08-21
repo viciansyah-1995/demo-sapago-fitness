@@ -6,7 +6,7 @@ import { branches } from '@/lib/member-demo/mock-data';
 import { daysSince, lastVisit, ltv, matchesPreset, useMemberDemo } from '@/lib/member-demo/store';
 import { SegmentPreset } from '@/lib/member-demo/types';
 import { useRouter } from 'expo-router';
-import { Bot, ChevronDown, Database, GitBranch, Megaphone, RefreshCw, UsersRound, WandSparkles } from 'lucide-react-native';
+import { BarChart3, Bot, ChevronDown, Database, GitBranch, Megaphone, RefreshCw, UsersRound, WandSparkles } from 'lucide-react-native';
 import { useMemo, useState } from 'react';
 import { Pressable, ScrollView, StyleSheet, Text, View } from 'react-native';
 
@@ -57,6 +57,7 @@ export default function MembersOverview() {
           [Megaphone, 'Campaign', 'Targeted WA simulation', '/members/campaign'],
           [RefreshCw, 'Automation', 'Trigger & execution log', '/members/automation'],
           [Bot, 'AI Member Context', 'Tool-grounded response', '/members/ai-demo'],
+          [BarChart3, 'Reporting', 'Branch & campaign metrics', '/members/reporting'],
         ].map(([Icon, title, subtitle, href]) => <Pressable key={String(title)} onPress={() => router.push(href as never)} style={styles.tool}><View style={styles.toolIcon}><Icon size={20} color={colors.green} /></View><Text style={styles.toolTitle}>{title as string}</Text><Text style={styles.toolSubtitle}>{subtitle as string}</Text></Pressable>)}
       </View>
       <Text style={styles.updated}>Demo date · {new Date().toLocaleDateString('id-ID', { day: 'numeric', month: 'long', year: 'numeric' })}</Text>
