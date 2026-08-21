@@ -1,0 +1,13 @@
+{
+  "expo": {
+    "name": "SapaGo Member Demo",
+    "slug": "sapago-member-demo",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "sapagomemberdemo",
+    "userInterfaceStyle": "light",
+    "web": { "bundler": "metro", "output": "static" },
+    "plugins": ["expo-router", "expo-document-picker"],
+    "experiments": { "typedRoutes": true }
+  }
+}
