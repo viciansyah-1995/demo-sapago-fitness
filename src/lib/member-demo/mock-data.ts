@@ -5,6 +5,7 @@ export const branches: Branch[] = [
   { id: 'bintaro', code: 'BTR', name: 'Bintaro' },
   { id: 'alsut', code: 'ALS', name: 'Alam Sutera' },
   { id: 'gading', code: 'GS', name: 'Gading Serpong' },
+  { id: 'driyorejo', code: 'DRY', name: 'Driyorejo' },
 ];
 
 const DAY = 86_400_000;
@@ -63,4 +64,3 @@ export const initialActivities: Activity[] = initialMembers.flatMap((member, ind
   { id: `a-${index}-2`, memberId: member.id, at: iso(-19), title: 'WhatsApp renewal reminder sent', detail: 'Delivered' },
   { id: `a-${index}-3`, memberId: member.id, at: member.transactions[0].at, title: 'Transaction recorded', detail: `Rp${member.transactions[0].amount.toLocaleString('id-ID')}` },
 ]);
-

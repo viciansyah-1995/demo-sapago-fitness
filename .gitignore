@@ -7,3 +7,5 @@ web-build/
 .env
 .env.*
 !.env.example
+references/gymbook/*.xlsx
+references/gymbook/*RAW*
